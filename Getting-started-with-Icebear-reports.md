@@ -15,7 +15,7 @@ report.AddField("FieldName", width, HeaderLabel:"Field Label");
 
 report.GeneratePDF($"c:\\temp\\Report {DateTime.Now:yyyyMMddhhmmss}.pdf");
 
-# Some extra control parameters in the AddField method
+### Some extra control parameters in the AddField method
 * Aligment : Left, Center, Right or justify
 * Mask : formatting numbers or date. Use the .net formatstring 
 `
