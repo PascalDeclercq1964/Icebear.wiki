@@ -2,9 +2,13 @@
 
 To create a report use the following code:
 
-`Report report = new Report();
+`
+Report report = new Report();
+
 report.DataSource = myData;
-report.AddField("FieldName", width);`
+
+report.AddField("FieldName", width);
+`
 
 ``
 use a IEnumerable of a strongly typed object as datasource
