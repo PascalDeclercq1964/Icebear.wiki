@@ -2,7 +2,7 @@
 
 To create a report use the following code:
 
-'Report report = new Report();'
+`Report report = new Report();`
 
 //use a IEnumerable of a strongly typed object as datasource
 'report.DataSource = myData; ' 
