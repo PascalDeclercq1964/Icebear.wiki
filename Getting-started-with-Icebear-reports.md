@@ -4,11 +4,11 @@ To create a report use the following code:
 
 `Report report = new Report();`
 
-//use a IEnumerable of a strongly typed object as datasource
 `report.DataSource = myData;`
+use a IEnumerable of a strongly typed object as datasource
 
-//adds a field to the detail, 3 pixels to the right of the previous field
 `report.AddField("FieldName", width); `
+adds a field to the detail, 3 pixels to the right of the previous field
 
 // same as previous line but adds a label in the pageheader section a he same horizontal position
 `report.AddField("FieldName", width, HeaderLabel:"Field Label"); `
