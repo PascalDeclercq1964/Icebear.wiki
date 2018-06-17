@@ -2,13 +2,11 @@
 
 To create a report use the following code:
 
-`
-`Report report = new Report();`
+Report report = new Report();
+report.DataSource = myData;
+report.AddField("FieldName", width);`
+report.AddField("FieldName", width, HeaderLabel:"Field Label");
 
-`report.DataSource = myData;`
-
-`report.AddField("FieldName", width);`
-`
 
 ``
 use a IEnumerable of a strongly typed object as datasource
@@ -16,7 +14,7 @@ use a IEnumerable of a strongly typed object as datasource
 ` `
 adds a field to the detail, 3 pixels to the right of the previous field
 
-`report.AddField("FieldName", width, HeaderLabel:"Field Label");` same as previous line but adds a label in the pageheader section a he same horizontal position
+`` same as previous line but adds a label in the pageheader section a he same horizontal position
 
 `report.GeneratePDF($"c:\\temp\\Report {DateTime.Now:yyyyMMddhhmmss}.pdf");` Generate the report to a PDF
 
