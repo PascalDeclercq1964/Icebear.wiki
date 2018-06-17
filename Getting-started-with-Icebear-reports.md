@@ -1,11 +1,11 @@
 # The simplest report
 
 To create a report use the following code:
-`
-Report report = new Report();
+
+'Report report = new Report();'
 
 //use a IEnumerable of a strongly typed object as datasource
-report.DataSource = myData;  
+'report.DataSource = myData; ' 
 
 //adds a field to the detail, 3 pixels to the right of the previous field
 report.AddField("FieldName", width); 
