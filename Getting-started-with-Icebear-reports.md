@@ -10,10 +10,9 @@ use a IEnumerable of a strongly typed object as datasource
 `report.AddField("FieldName", width); `
 adds a field to the detail, 3 pixels to the right of the previous field
 
-// same as previous line but adds a label in the pageheader section a he same horizontal position
-`report.AddField("FieldName", width, HeaderLabel:"Field Label"); `
+`report.AddField("FieldName", width, HeaderLabel:"Field Label");` same as previous line but adds a label in the pageheader section a he same horizontal position
 
-`report.GeneratePDF($"c:\\temp\\Report {DateTime.Now:yyyyMMddhhmmss}.pdf");`
+`report.GeneratePDF($"c:\\temp\\Report {DateTime.Now:yyyyMMddhhmmss}.pdf");` Generate the report to a PDF
 
 ### Some extra control parameters in the AddField method
 * Aligment : Left, Center, Right or justify
