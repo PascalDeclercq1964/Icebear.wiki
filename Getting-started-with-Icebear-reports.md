@@ -3,14 +3,9 @@
 To create a report use the following code:
 
 `Report report = new Report();`
-
 `report.DataSource = myData;`
-
 `report.AddField("FieldName", width);`
-
 `report.AddField("FieldName", width, HeaderLabel:"Field Label");`
-
-
 
 ``
 use a IEnumerable of a strongly typed object as datasource
