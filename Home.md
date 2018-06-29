@@ -10,3 +10,7 @@ To get started:
 
 Other resources
 * [Reference guide](wiki/reference-guide)
+* Examples - based on the northwind database
+** Basic customerlist
+** ProductList
+** Order confirmations
