@@ -1,4 +1,4 @@
 ### Quick links
 
-[Home](wiki)  
+[Home]()  
 [Reference guide](wiki/reference-guide)   
