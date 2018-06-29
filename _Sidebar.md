@@ -1,4 +1,4 @@
 ### Quick links
 
-[Home](/PascalDeclercq1964/Icebear)  
-[Reference guide](reference-guide)   
+[Home](/PascalDeclercq1964/Icebear/Wiki)  
+[Reference guide](wiki/reference-guide)   
