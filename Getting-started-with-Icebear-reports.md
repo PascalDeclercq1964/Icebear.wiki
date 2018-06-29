@@ -1,6 +1,6 @@
 # The simplest report
 
-`To create a report use the following code:`
+To create a very basic report use the following code:
 
 `Report report = new Report();`
 
