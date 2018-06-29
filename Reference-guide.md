@@ -1,4 +1,5 @@
 # Report class
+## Constructor
 ## Properties
 ## Methods
 # ReportSection Class
