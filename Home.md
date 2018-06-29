@@ -7,3 +7,8 @@ To get started:
 * Add some totals to the report
 * Add grouping
 * Make the look of your reports consistent
+* More control over the elements in the report
+
+Other resources
+* Command reference
+
