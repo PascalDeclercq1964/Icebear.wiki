@@ -9,4 +9,4 @@ To get started:
 * [More control over the elements in the report](wii/morecontrol)
 
 Other resources
-* [Reference guide](wiki/referenceguide)
+* [Reference guide](wiki/reference-guide)
