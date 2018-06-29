@@ -26,3 +26,5 @@ Generate the report to a PDF
     report.AddField("UnitsInStock", 60, HeaderLabel: "Stock qty", Alignment: Alignment.Right); 
     report.AddField("UnitsOnOrder", 60, HeaderLabel: "On order qty", Alignment: Alignment.Right, Mask: "#"); 
 
+# Next
+[Make the page a bit more fancy](https://github.com/PascalDeclercq1964/Icebear/wiki/Make-the-page-a-bit-more-fancy)
