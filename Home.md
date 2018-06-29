@@ -1,1 +1,9 @@
 Welcome to the Icebear wiki!
+
+To get started:
+* Create the simplest report
+* Add a basic header
+* Make the page a bit more fancy
+* Add some totals to the report
+* Add grouping
+* Make the look of your reports consistent
