@@ -1,3 +1,4 @@
 ### Quick links
 
-[Test](#)
+[Home](#)
+[Reference guide](#)
