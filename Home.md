@@ -9,4 +9,4 @@ To get started:
 * [More control over the elements in the report](#)
 
 Other resources
-* [Command reference](#)
+* [Reference guide](#)
