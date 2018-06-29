@@ -1,1 +1,1 @@
-[Documentation home](#) | [Reference guide]
+[Documentation home](#) | [Reference guide](wiki/reference-guide)
