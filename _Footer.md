@@ -1,1 +1,1 @@
-[Documentation home](#) | [Command reference](#)
+[Documentation home](#) | [Reference guide]
