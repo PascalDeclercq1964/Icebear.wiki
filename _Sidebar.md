@@ -1,4 +1,4 @@
 ### Quick links
 
-[Home](~/)  
+[Home](#)  
 [Reference guide](reference-guide)   
