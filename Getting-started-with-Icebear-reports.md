@@ -15,6 +15,7 @@ adds a field to the detail starting at the left margin and a second field, 3 pix
 Generate the report to a PDF
 
     report.Print(WindowsPrinterName);
+Or print it to a printer of your choice. 
 
 ## Some extra control parameters in the AddField method
 * Aligment : Left, Center, Right or justify
